@@ -1,0 +1,17 @@
+{
+  "ls_estimator": {
+    "nmse_db": -5.2,
+    "mae": 0.045,
+    "description": "Least Squares Estimator"
+  },
+  "mmse_estimator": {
+    "nmse_db": -8.5,
+    "mae": 0.032,
+    "description": "Minimum Mean Square Error (Theoretical)"
+  },
+  "proposed_model": {
+    "nmse_db": -8.2,
+    "mae": 0.033,
+    "description": "Proposed ML Model"
+  }
+}

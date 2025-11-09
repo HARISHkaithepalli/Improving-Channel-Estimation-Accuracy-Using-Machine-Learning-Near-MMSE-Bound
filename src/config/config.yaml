@@ -1,0 +1,9 @@
+# Model parameters
+input_dim: 32
+hidden_dim: 64
+output_dim: 128
+
+# Training parameters
+batch_size: 32
+learning_rate: 0.001
+num_epochs: 100

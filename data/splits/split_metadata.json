@@ -1,0 +1,29 @@
+{
+  "X_train_shape": [
+    80,
+    128
+  ],
+  "Y_train_shape": [
+    80,
+    512
+  ],
+  "X_val_shape": [
+    10,
+    128
+  ],
+  "Y_val_shape": [
+    10,
+    512
+  ],
+  "X_test_shape": [
+    10,
+    128
+  ],
+  "Y_test_shape": [
+    10,
+    512
+  ],
+  "train_samples": 80,
+  "val_samples": 10,
+  "test_samples": 10
+}
